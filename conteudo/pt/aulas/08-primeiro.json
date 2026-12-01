@@ -228,11 +228,11 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        { "t": "Próximo: curso 1 da formaçêo, verificaçêo e evals", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "check" },
-        { "t": "Curso 2: execuçêo longa", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "relogio" },
-        { "t": "Curso 3: multiagente e orquestraçêo", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "robo" },
-        { "t": "Curso 4: segurança do loop autônomo", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "escudo" },
-        { "t": "Curso 5: o loop que aprende", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "grafico" },
+        { "t": "Próximo: curso 1 da formaçêo, verificaçêo e evals", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-base-v72/arckhe-/", "icone": "check" },
+        { "t": "Curso 2: execuçêo longa", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-base-v72/arckhe-/", "icone": "relogio" },
+        { "t": "Curso 3: multiagente e orquestraçêo", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-base-v72/arckhe-/", "icone": "robo" },
+        { "t": "Curso 4: segurança do loop autônomo", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-base-v72/arckhe-/", "icone": "escudo" },
+        { "t": "Curso 5: o loop que aprende", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-base-v72/arckhe-/", "icone": "grafico" },
         { "t": "Área LOOP-R Engenharia no eventos.ARCKHÉ.pro", "href": "https://eventos.ARCKHÉ.pro/loop-r-engenharia/", "icone": "camadas" }
       ]
     }

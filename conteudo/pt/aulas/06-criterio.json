@@ -216,8 +216,8 @@
       "titulo": "Para ir além",
       "links": [
         { "t": "Template goal.md do kit execucao-longa (com a escala)", "href": "https://github.com/linnoff88-dev/execucao-longa/blob/main/templates/goal.md", "icone": "arquivo" },
-        { "t": "Curso 1 da formaçêo: verificaçêo e evals (nível 4, avaliador separado)", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "check" },
-        { "t": "Curso 2 da formaçêo: escrever o goal.md nível 3+ completo", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "alvo" }
+        { "t": "Curso 1 da formaçêo: verificaçêo e evals (nível 4, avaliador separado)", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-base-v72/arckhe-/", "icone": "check" },
+        { "t": "Curso 2 da formaçêo: escrever o goal.md nível 3+ completo", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-base-v72/arckhe-/", "icone": "alvo" }
       ]
     }
   ]

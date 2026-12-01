@@ -243,9 +243,9 @@
       "titulo": "Para ir além",
       "links": [
         { "t": "LOOP-R no GitHub (framework, agentes, exemplo)", "href": "https://github.com/linnoff88-dev/loop-r", "icone": "git" },
-        { "t": "Guia do LOOP-R", "href": "https://linnoff88-dev.github.io/arckhe-/guia/", "icone": "camadas" },
-        { "t": "LOOP-R em vídeo: 5 trilhas, PT/EN/ES", "href": "https://linnoff88-dev.github.io/arckhe-/videos/", "icone": "video" },
-        { "t": "Curso 5 da formaçêo: o loop que aprende (promoçêo e rollback)", "href": "https://linnoff88-dev.github.io/arckhe-/", "icone": "grafico" }
+        { "t": "Guia do LOOP-R", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-base-v72/guia/", "icone": "camadas" },
+        { "t": "LOOP-R em vídeo: 5 trilhas, PT/EN/ES", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-base-v72/arckhe-/videos/", "icone": "video" },
+        { "t": "Curso 5 da formaçêo: o loop que aprende (promoçêo e rollback)", "href": "https://linnoff88-dev.github.io/arckhe-loop-r-eng-base-v72/arckhe-/", "icone": "grafico" }
       ]
     }
   ]
